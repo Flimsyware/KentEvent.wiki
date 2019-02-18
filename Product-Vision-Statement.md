@@ -1,0 +1,1 @@
+"To unite campus and help students find their passion"
