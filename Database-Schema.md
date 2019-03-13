@@ -8,7 +8,7 @@ CreatorID int NOT NULL,
 Description varchar(1000),
 StartTime time NOT NULL,
 EndTime time NOT NULL,
-Date date NOT NULL;
+Date date NOT NULL,
 CreationDate date NOT NULL,
 CreationTime time NOT NULL,
 Cost int NOT NULL DEFAULT(0),
