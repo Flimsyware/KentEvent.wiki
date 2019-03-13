@@ -37,7 +37,7 @@ LastName varchar(20),
 FirstName varchar(20) NOT NULL,
 Email varchar(50) NOT NULL,
 Password varchar(20),
-Role ENUM('Guest', 'Creator', 'Admin'),
+Role ENUM('Guest', 'Creator', 'Admin') NOT NULL,
 Bio varchar(280)
 PRIMARY KEY (ID),
 FOREIGN KEY (UniversityID) REFERENCES University(ID)
