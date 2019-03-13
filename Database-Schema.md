@@ -3,7 +3,7 @@ SQL to make event table
 CREATE TABLE Event(
 Name varchar(255) NOT NULL,
 ID int NOT NULL,
-UniversityID NOT NULL,
+UniversityID int NOT NULL,
 CreatorID int NOT NULL,
 Description varchar(1000),
 StartTime time NOT NULL,
