@@ -32,7 +32,7 @@ SQL to make User table
 CREATE TABLE User(
 ID int NOT NULL AUTO_INCREMENT,
 GoogleToken TEXT,
-UniversityID varchar(20) NOT NULL,
+UniversityID int NOT NULL,
 LastName varchar(20),
 FirstName varchar(20) NOT NULL,
 Email varchar(50) NOT NULL,
