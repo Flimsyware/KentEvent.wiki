@@ -26,7 +26,9 @@ Name varchar(255) NOT NULL,
 ID int NOT NULL,
 Address varchar(255) NOT NULL
 );
-
+```
+SQL to make User table
+``` 
 CREATE TABLE User(
 ID int NOT NULL,
 GoogleToken varchar(2000),
