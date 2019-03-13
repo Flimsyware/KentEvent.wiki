@@ -27,4 +27,17 @@ ID int NOT NULL,
 Address varchar(255) NOT NULL
 );
 
+CREATE TABLE User(
+ID int NOT NULL,
+GoogleToken varchar(2000),
+UniversityID varchar(20) NOT NULL,
+LastName varchar(20),
+FirstName varchar(20) NOT NULL,
+Email varchar(50) NOT NULL,
+Password varchar(20),
+Role varchar(50),
+Bio varchar(280)
+PRIMARY KEY (ID),
+FOREIGN KEY (UniversityID) REFERENCES University(ID)
+);
 ```
