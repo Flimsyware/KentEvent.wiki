@@ -1,3 +1,4 @@
+SQL to make event table
 ```
 CREATE TABLE Event(
 Name varchar(255) NOT NULL,
@@ -15,5 +16,3 @@ PRIMARY KEY (ID),
 FOREIGN KEY (CreatorID) REFERENCES User(ID)
 );
 ```
-
-jhkj
