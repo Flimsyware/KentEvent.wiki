@@ -1,4 +1,5 @@
-```CREATE TABLE Event(
+```
+CREATE TABLE Event(
 Name varchar(255) NOT NULL,
 ID int NOT NULL,
 CreatorID int NOT NULL,
