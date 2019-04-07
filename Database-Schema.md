@@ -23,8 +23,8 @@ SQL to make university table
 ```
 CREATE TABLE University(
 ID int NOT NULL AUTO_INCREMENT,
-Name varchar(255) NOT NULL,
-Address varchar(255) NOT NULL
+Name varchar(255) NOT NULL UNIQUE,
+Address varchar(255) NOT NULL UNIQUE
 );
 ```
 SQL to make User table
@@ -32,10 +32,10 @@ SQL to make User table
 CREATE TABLE User(
 ID int NOT NULL AUTO_INCREMENT,
 GoogleToken TEXT,
-UniversityID int NOT NULL,
+UniversityID int,
 FirstName varchar(20) NOT NULL,
 LastName varchar(20),
-Email varchar(50) NOT NULL,
+Email varchar(50) NOT NULL UNIQUE,
 Password varchar(20),
 Role ENUM('Guest', 'Creator', 'Admin') NOT NULL,
 Bio varchar(255),
