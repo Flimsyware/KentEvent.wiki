@@ -33,11 +33,11 @@ CREATE TABLE User(
 ID int NOT NULL AUTO_INCREMENT,
 GoogleToken TEXT,
 UniversityID int,
-FirstName varchar(20) NOT NULL,
+FirstName varchar(20),
 LastName varchar(20),
 Email varchar(50) NOT NULL UNIQUE,
 Password varchar(20),
-Role ENUM('Guest', 'Creator', 'Admin') NOT NULL,
+Role ENUM('User', 'Host', 'Admin') NOT NULL,
 Bio varchar(255),
 PRIMARY KEY (ID),
 FOREIGN KEY (UniversityID) REFERENCES University(ID)
